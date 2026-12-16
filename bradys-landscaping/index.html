@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; connect-src https://ping.micountllc.com;">
 <title>3 Website Concepts for Bradys Landscaping — Canton, Ohio</title>
 <meta name="description" content="3 custom website designs built for Bradys Landscaping (4.9★ · 322 Google reviews) in Canton, Ohio. Preview desktop &amp; mobile.">
 <meta property="og:title" content="3 Website Designs for Bradys Landscaping">
@@ -163,9 +163,9 @@ body.viewing #viewer{display:flex}
           <p>Focused, straight-to-the-point trade layout putting your rating, services, and click-to-call front and center.</p>
           <div class="card-actions">
             <button type="button" class="btn-primary" data-preview="1">View Full Demo</button>
-            <a class="btn-sms" href="sms:+19494414671?&amp;body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%201%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
+            <a class="btn-sms" data-ping-sms="1" href="sms:+19494414671?&amp;body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%201%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
           </div>
-          <a class="claim-sub" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt1" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 1 ($599) →</a>
+          <a class="claim-sub" data-ping-claim="1" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt1" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 1 ($599) →</a>
         </div>
       </article>
       <article class="opt-card" data-open="2">
@@ -186,9 +186,9 @@ body.viewing #viewer{display:flex}
           <p>Dark architectural aesthetic with condensed headlines, live review telemetry card, service matrix, and dispatch hours.</p>
           <div class="card-actions">
             <button type="button" class="btn-primary" data-preview="2">View Full Demo</button>
-            <a class="btn-sms" href="sms:+19494414671?&amp;body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%202%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
+            <a class="btn-sms" data-ping-sms="2" href="sms:+19494414671?&amp;body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%202%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
           </div>
-          <a class="claim-sub" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt2" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 2 ($599) →</a>
+          <a class="claim-sub" data-ping-claim="2" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt2" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 2 ($599) →</a>
         </div>
       </article>
       <article class="opt-card" data-open="3">
@@ -209,9 +209,9 @@ body.viewing #viewer{display:flex}
           <p>Sunlit ivory palette with editorial serif typography, featured homeowner quote above the fold, and neighborly warmth.</p>
           <div class="card-actions">
             <button type="button" class="btn-primary" data-preview="3">View Full Demo</button>
-            <a class="btn-sms" href="sms:+19494414671?&amp;body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%203%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
+            <a class="btn-sms" data-ping-sms="3" href="sms:+19494414671?&amp;body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%203%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
           </div>
-          <a class="claim-sub" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt3" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 3 ($599) →</a>
+          <a class="claim-sub" data-ping-claim="3" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt3" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 3 ($599) →</a>
         </div>
       </article>
     </section>
@@ -256,8 +256,37 @@ body.viewing #viewer{display:flex}
 const OPTIONS = [{"id": 1, "file": "option-1.html", "name": "Classic Local Pro", "badge": "Option 1", "vibe": "Clean · Direct · High-Conversion", "desc": "Focused, straight-to-the-point trade layout putting your rating, services, and click-to-call front and center.", "claim": "https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt1", "sms": "sms:+19494414671?&body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%201%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk."}, {"id": 2, "file": "option-2.html", "name": "Bold Industrial Dark", "badge": "Option 2", "vibe": "Rugged · High-Contrast · Authority", "desc": "Dark architectural aesthetic with condensed headlines, live review telemetry card, service matrix, and dispatch hours.", "claim": "https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt2", "sms": "sms:+19494414671?&body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%202%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk."}, {"id": 3, "file": "option-3.html", "name": "Warm Neighborhood Editorial", "badge": "Option 3", "vibe": "Trust-First · Light · Approachable", "desc": "Sunlit ivory palette with editorial serif typography, featured homeowner quote above the fold, and neighborly warmth.", "claim": "https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=bradys-landscaping_opt3", "sms": "sms:+19494414671?&body=Hey%20Wilder%2C%20I%27m%20looking%20at%20Option%203%20for%20Bradys%20Landscaping%20%E2%80%94%20let%27s%20talk."}];
 const PRICE = "$599";
 const SENDER = "Wilder";
+const SLUG = "bradys-landscaping";
+const BIZ_NAME = "Bradys Landscaping";
+const PING_URL = "https://ping.micountllc.com/e";
 let activeId = 1;
 let viewport = window.innerWidth < 760 ? 'mobile' : 'desktop';
+
+function sendPing(ev, opt) {
+  if (!PING_URL) return;
+  const host = window.location.hostname;
+  const forceTest = window.location.search.includes('testping=1');
+  if (!forceTest && (!host || host === '127.0.0.1' || host === 'localhost')) return;
+  const body = JSON.stringify({ slug: SLUG, biz: BIZ_NAME, ev, opt: opt ? String(opt) : '' });
+  try {
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(PING_URL, new Blob([body], { type: 'text/plain' }));
+    } else {
+      fetch(PING_URL, { method: 'POST', mode: 'cors', keepalive: true, body }).catch(() => {});
+    }
+  } catch (_) {}
+}
+
+let openSent = false;
+function scheduleOpenPing() {
+  if (openSent || document.visibilityState !== 'visible') return;
+  openSent = true;
+  setTimeout(() => {
+    if (document.visibilityState === 'visible') sendPing('open', '');
+  }, 1200);
+}
+if (document.visibilityState === 'visible') scheduleOpenPing();
+else document.addEventListener('visibilitychange', scheduleOpenPing, { once: true });
 
 function scaleThumbs() {
   document.querySelectorAll('.thumb-stage').forEach(stage => {
@@ -299,6 +328,7 @@ function openOption(id, pushHash) {
     btn.classList.toggle('active', Number(btn.dataset.switch) === opt.id);
   });
   setViewport(viewport);
+  sendPing('option', opt.id);
   if (pushHash !== false) {
     history.replaceState(null, '', '#option-' + opt.id);
   }
@@ -329,6 +359,14 @@ document.querySelectorAll('[data-switch]').forEach(btn => {
 document.querySelectorAll('[data-vp]').forEach(btn => {
   btn.addEventListener('click', () => setViewport(btn.dataset.vp));
 });
+document.querySelectorAll('[data-ping-sms]').forEach(el => {
+  el.addEventListener('click', () => sendPing('sms', el.dataset.pingSms));
+});
+document.querySelectorAll('[data-ping-claim]').forEach(el => {
+  el.addEventListener('click', () => sendPing('claim', el.dataset.pingClaim));
+});
+document.getElementById('smsBtn').addEventListener('click', () => sendPing('sms', activeId));
+document.getElementById('claimBtn').addEventListener('click', () => sendPing('claim', activeId));
 document.getElementById('backBtn').addEventListener('click', closeViewer);
 
 window.addEventListener('keydown', e => {
