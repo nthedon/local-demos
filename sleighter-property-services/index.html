@@ -259,14 +259,42 @@ const SENDER = "Wilder";
 const SLUG = "sleighter-property-services";
 const BIZ_NAME = "Sleighter Property Services";
 const PING_URL = "https://ping.micountllc.com/e";
+const MUTE_KEY = 'mic_mute';
+const OPEN_KEY = 'mic_open_' + SLUG;
+const OPEN_COOLDOWN_MS = 12 * 60 * 60 * 1000;
 let activeId = 1;
 let viewport = window.innerWidth < 760 ? 'mobile' : 'desktop';
+
+function showMuteNotice(msg) {
+  const el = document.createElement('div');
+  el.textContent = msg;
+  el.style.cssText = 'position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:999;background:#111622;color:#f8fafc;border:1px solid #2b5cff;padding:9px 16px;border-radius:999px;font-size:.8rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.45)';
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 4200);
+}
+
+(function handleMuteParam() {
+  try {
+    const qs = new URLSearchParams(window.location.search);
+    if (qs.get('mute') === '1') {
+      localStorage.setItem(MUTE_KEY, '1');
+      showMuteNotice('Alerts muted on this device (?mute=0 to re-enable)');
+    } else if (qs.get('mute') === '0') {
+      localStorage.removeItem(MUTE_KEY);
+      showMuteNotice('Alerts re-enabled on this device');
+    }
+  } catch (_) {}
+})();
+
+function isMuted() {
+  try { return localStorage.getItem(MUTE_KEY) === '1'; } catch (_) { return false; }
+}
 
 function sendPing(ev, opt) {
   if (!PING_URL) return;
   const host = window.location.hostname;
   const forceTest = window.location.search.includes('testping=1');
-  if (!forceTest && (!host || host === '127.0.0.1' || host === 'localhost')) return;
+  if (!forceTest && (isMuted() || !host || host === '127.0.0.1' || host === 'localhost')) return;
   const body = JSON.stringify({ slug: SLUG, biz: BIZ_NAME, ev, opt: opt ? String(opt) : '' });
   try {
     if (navigator.sendBeacon) {
@@ -278,15 +306,42 @@ function sendPing(ev, opt) {
 }
 
 let openSent = false;
-function scheduleOpenPing() {
-  if (openSent || document.visibilityState !== 'visible') return;
+function fireOpenOnce() {
+  if (openSent) return;
+  try {
+    const last = Number(localStorage.getItem(OPEN_KEY) || '0');
+    if (last && (Date.now() - last) < OPEN_COOLDOWN_MS) {
+      openSent = true;
+      return;
+    }
+  } catch (_) {}
   openSent = true;
-  setTimeout(() => {
-    if (document.visibilityState === 'visible') sendPing('open', '');
-  }, 1200);
+  try { localStorage.setItem(OPEN_KEY, String(Date.now())); } catch (_) {}
+  sendPing('open', '');
 }
-if (document.visibilityState === 'visible') scheduleOpenPing();
-else document.addEventListener('visibilitychange', scheduleOpenPing, { once: true });
+
+// Require real user interaction (touch/scroll/click/key) OR a genuine fresh navigate visit
+// (never fires on iOS Safari background/nearby-tab reloads or back_forward restores)
+(function armOpenPing() {
+  const navEntry = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || null;
+  const navType = navEntry ? navEntry.type : 'navigate';
+  const onInteract = () => fireOpenOnce();
+  ['pointerdown', 'touchstart', 'scroll', 'keydown'].forEach(evt => {
+    window.addEventListener(evt, onInteract, { once: true, passive: true });
+  });
+  if (navType === 'navigate') {
+    const checkFresh = () => {
+      if (openSent || document.visibilityState !== 'visible') return;
+      setTimeout(() => {
+        if (!openSent && document.visibilityState === 'visible' && document.hasFocus()) {
+          fireOpenOnce();
+        }
+      }, 1500);
+    };
+    if (document.visibilityState === 'visible') checkFresh();
+    else document.addEventListener('visibilitychange', checkFresh, { once: true });
+  }
+})();
 
 function scaleThumbs() {
   document.querySelectorAll('.thumb-stage').forEach(stage => {
@@ -328,8 +383,8 @@ function openOption(id, pushHash) {
     btn.classList.toggle('active', Number(btn.dataset.switch) === opt.id);
   });
   setViewport(viewport);
-  sendPing('option', opt.id);
   if (pushHash !== false) {
+    sendPing('option', opt.id);
     history.replaceState(null, '', '#option-' + opt.id);
   }
 }
