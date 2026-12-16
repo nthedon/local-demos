@@ -31,7 +31,7 @@
 
 ### 4. Local Real-Time Prospecting CRM (Private Local Tooling)
 - Built a zero-dependency Python 3 + SQLite local CRM server (`crm_server.py` + `crm_ui.html` + `crm.db`) for live prospecting:
-  - Instant-save pipeline stages, live editable lead details/notes, dynamic call scripts, attributed Stripe link copiers, timestamped activity log, live custom-copy rebuilds, CSV/JSON export, and local 3-design modal previews.
+  - Instant-save pipeline stages, live editable lead details/notes, **native 1-touch Click-to-Call (`tel:`) & pre-filled Click-to-Text (`sms:`) with automatic timeline logging**, dynamic call scripts, attributed Stripe link copiers, timestamped activity log, live custom-copy rebuilds, CSV/JSON export, and local 3-design modal previews.
   - High-contrast **Light / Dark mode** toggle persisted to `localStorage`.
   - Built-in **Post-Sale Delivery & Google Business Profile (GBP) Checklist** with 1-click SMS templates for 2-minute owner walkthroughs and Agency Manager invites.
   - Enforces `CRM_AUTH_TOKEN` authentication whenever bound beyond `127.0.0.1` for safe hosting on a main PC / Tailscale.
