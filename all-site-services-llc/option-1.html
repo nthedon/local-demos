@@ -61,6 +61,16 @@ figcaption{color:var(--muted);font-size:.84rem;font-weight:600}
 .cta h2{color:#fff;margin-bottom:10px}
 .cta p{color:rgba(255,255,255,.88);margin-bottom:28px;font-size:1.02rem}
 .cta a.phone{display:inline-block;background:#fff;color:var(--d);font-weight:800;font-size:clamp(1.2rem,3vw,1.75rem);text-decoration:none;padding:16px 40px;border-radius:14px;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.est-box{max-width:720px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 10px 30px rgba(15,23,42,.05)}
+.est-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.est-field{display:flex;flex-direction:column;gap:5px}
+.est-field.full{grid-column:1/-1}
+.est-field label{font-size:.78rem;font-weight:700;color:#334155}
+.est-field input,.est-field select,.est-field textarea{border:1px solid #cbd5e1;border-radius:9px;padding:11px 12px;font-size:.92rem;font-family:inherit;background:#f8fafc;color:#0f172a}
+.est-field textarea{min-height:82px;resize:vertical}
+.est-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:16px}
+.est-note{font-size:.78rem;color:var(--muted)}
+@media(max-width:640px){.est-grid{grid-template-columns:1fr}}
 footer{background:var(--d);color:#94a3b8;font-size:.82rem;padding:32px 0;text-align:center}
 footer a{color:var(--a)}
 @media(max-width:760px){
@@ -84,7 +94,7 @@ footer a{color:var(--a)}
 <div class="hero"><div class="wrap">
   <div class="badge"><span class="s">★★★★★</span> 4.8 · 24 Google reviews</div>
   <h1>The Zanesville Demolition Crew That Answers When It Matters.</h1>
-  <p>All Site Services, LLC has been doing demolition for neighbors who keep coming back. 24 Google reviews · 4.8★ average. Serving Zanesville, Ohio.</p>
+  <p>All Site Services has been doing demolition for neighbors who keep coming back. 24 Google reviews · 4.8★ average. Serving Zanesville, Ohio.</p>
   <a class="btn" href="tel:+17406176857">Call Now — (740) 617-6857</a>
   <div class="trust">
     <span>✓ Zanesville, Ohio &amp; surrounding areas</span>
@@ -128,8 +138,8 @@ footer a{color:var(--a)}
 <section id="about"><div class="wrap">
   <div class="split">
     <div>
-      <h2>About All Site Services, LLC</h2>
-      <p class="about" style="margin-top:14px">Led by Tim, All Site Services, LLC works out of Zanesville, Ohio and has earned 24 Google reviews at 4.8 stars. Customers keep mentioning the same things: they answer the phone, they show up when promised, and they leave every property clean. Most calls are for storage &amp; garage teardown, site cleanup, full structure removal.</p>
+      <h2>About All Site Services</h2>
+      <p class="about" style="margin-top:14px">Led by Tim, All Site Services works out of Zanesville, Ohio and has earned 24 Google reviews at 4.8 stars. Customers keep mentioning the same things: they answer the phone, they show up when promised, and they leave every property clean. Most calls are for storage &amp; garage teardown, site cleanup, full structure removal.</p>
     </div>
     <div class="fact">
       <h3>AT A GLANCE</h3>
@@ -143,9 +153,26 @@ footer a{color:var(--a)}
   </div>
 </div></section>
 
+<section id="estimate" class="alt"><div class="wrap">
+  <div class="est-box">
+    <h2>Request a Free Estimate</h2>
+    <p class="sub" style="margin-bottom:4px">Tell All Site Services what you need done in Zanesville, Ohio.</p>
+    <div class="est-grid">
+      <div class="est-field"><label>Your Name</label><input type="text" placeholder="Jane Smith"></div>
+      <div class="est-field"><label>Phone Number</label><input type="tel" placeholder="(555) 555-0199"></div>
+      <div class="est-field full"><label>Service Needed</label><select><option>Storage &amp; Garage Teardown</option><option>Site Cleanup</option><option>Full Structure Removal</option><option>Other / General Estimate</option></select></div>
+      <div class="est-field full"><label>Job Details</label><textarea placeholder="Address or neighborhood, timeline, anything helpful…"></textarea></div>
+    </div>
+    <div class="est-foot">
+      <a class="btn" href="tel:+17406176857">Send Request or Call (740) 617-6857</a>
+      <span class="est-note">Preview form — routes instant estimate texts &amp; emails straight to your phone when live.</span>
+    </div>
+  </div>
+</div></section>
+
 <div class="cta" id="claim">
   <h2>Need it gone, clean, and fast?</h2>
-  <p>Call All Site Services, LLC direct — Zanesville, Ohio</p>
+  <p>Call All Site Services direct — Zanesville, Ohio</p>
   <a class="phone" href="tel:+17406176857">(740) 617-6857</a>
 </div>
 

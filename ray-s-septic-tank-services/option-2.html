@@ -119,6 +119,19 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1;color:#fff}
 .hr-row b{color:#fff;font-family:'JetBrains Mono',monospace;font-size:.82rem;text-align:right}
 
 /* Dispatch CTA */
+.est2{background:var(--surface);border:1px solid var(--line-strong);border-radius:10px;padding:30px;margin-top:34px}
+.est2-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.est2-head h3{font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;text-transform:uppercase;color:#fff}
+.est2-tag{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--accent);letter-spacing:.1em}
+.est2-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.est2-f{display:flex;flex-direction:column;gap:5px}
+.est2-f.full{grid-column:1/-1}
+.est2-f label{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.est2-f input,.est2-f select,.est2-f textarea{background:var(--bg);border:1px solid var(--line-strong);border-radius:6px;padding:11px 12px;color:#fff;font-family:inherit;font-size:.9rem}
+.est2-f textarea{min-height:74px;resize:vertical}
+.est2-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:16px}
+.est2-note{font-size:.76rem;color:var(--dim)}
+@media(max-width:760px){.est2-grid{grid-template-columns:1fr}}
 .dispatch{background:var(--accent);color:var(--accent-ink);padding:64px 0}
 .dispatch-in{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
 .dispatch h2{color:var(--accent-ink);font-size:clamp(2.2rem,5vw,3.4rem);line-height:.96}
@@ -278,6 +291,24 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600}
   <div class="hours-box">
     <h3>Operating Hours</h3>
     <div class="hr-row"><span>Estimates &amp; Dispatch</span><b>Call Direct</b></div>
+  </div>
+</div>
+<div class="wrap">
+  <div class="est2" id="estimate">
+    <div class="est2-head">
+      <h3>Request a Fast Job Quote</h3>
+      <span class="est2-tag">// INSTANT CALLBACK REQUEST</span>
+    </div>
+    <div class="est2-grid">
+      <div class="est2-f"><label>Your Name</label><input type="text" placeholder="Mike Taylor"></div>
+      <div class="est2-f"><label>Phone Number</label><input type="tel" placeholder="(555) 555-0199"></div>
+      <div class="est2-f"><label>Service Needed</label><select><option>Septic Pumping</option><option>Repairs</option><option>Inspections</option><option>Other / Custom Job</option></select></div>
+      <div class="est2-f full"><label>Job Location &amp; Notes</label><textarea placeholder="Briefly describe the job and your town…"></textarea></div>
+    </div>
+    <div class="est2-foot">
+      <a class="btn-accent" href="tel:+17656756711">Request Quote or Call (765) 675-6711</a>
+      <span class="est2-note">Preview form — delivers instant estimate texts &amp; emails straight to your phone when live.</span>
+    </div>
   </div>
 </div></section>
 
