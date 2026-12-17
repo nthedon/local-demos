@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; connect-src https://ping.micountllc.com;">
+<title>3 Website Concepts for Ambriz Sanitation LLC — Tyler, Texas</title>
+<meta name="description" content="3 custom website designs built for Ambriz Sanitation LLC (5.0★ · 24 Google reviews) in Tyler, Texas. Preview desktop &amp; mobile.">
+<meta property="og:title" content="3 Website Designs for Ambriz Sanitation LLC">
+<meta property="og:description" content="24 Google reviews at 5.0★. Pick your favorite of 3 custom designs built from your real reviews — preview free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://demos.micountllc.com/ambriz-sanitation-llc/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#090c12;--panel:#111622;--panel2:#161d2d;
+  --line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);
+  --ink:#f8fafc;--muted:#94a3b8;--dim:#64748b;
+  --blue:#2b5cff;--blue-lt:#7c9bff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:'Inter Tight',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh}
+h1,h2,.disp{font-family:'Bricolage Grotesque',-apple-system,sans-serif}
+
+/* Gallery View */
+#gallery{min-height:100vh;background-image:radial-gradient(1000px 480px at 50% -12%,rgba(43,92,255,.26),transparent 65%)}
+.g-top{border-bottom:1px solid var(--line);background:rgba(9,12,18,.82);backdrop-filter:blur(10px);position:sticky;top:0;z-index:20}
+.g-wrap{max-width:1320px;margin:0 auto;padding:0 24px}
+.g-top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.mic-brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.94rem;letter-spacing:-.01em}
+.mic-dot{width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 14px var(--blue)}
+.mic-sub{color:var(--muted);font-weight:500;font-size:.84rem}
+.g-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.price-chip{background:rgba(43,92,255,.14);border:1px solid rgba(124,155,255,.28);color:#c7d7ff;padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:600}
+.call-sender{color:#fff;text-decoration:none;font-size:.84rem;font-weight:600;background:var(--panel2);border:1px solid var(--line2);padding:7px 14px;border-radius:8px}
+.call-sender:hover{border-color:var(--blue-lt)}
+
+.g-hero{padding:48px 0 36px;text-align:center}
+.biz-pill{display:inline-flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line2);padding:7px 15px;border-radius:999px;font-size:.83rem;color:#cbd5e1;margin-bottom:18px}
+.biz-pill b{color:#fbbf24}
+.g-hero h1{font-size:clamp(2rem,4.4vw,3.3rem);letter-spacing:-.03em;line-height:1.06;max-width:22ch;margin:0 auto 14px}
+.g-hero p{color:var(--muted);max-width:62ch;margin:0 auto;font-size:1.02rem}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-bottom:64px}
+.opt-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.opt-card:hover{transform:translateY(-4px);border-color:rgba(124,155,255,.45);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.chrome{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:#0d121c;border-bottom:1px solid var(--line)}
+.dots{display:flex;gap:5px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#334155;display:block}
+.url-bar{font-size:.72rem;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.opt-pill{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-lt);background:rgba(43,92,255,.15);padding:3px 8px;border-radius:999px;flex:none}
+
+.thumb-stage{position:relative;width:100%;aspect-ratio:16/11;overflow:hidden;background:#0f172a;cursor:pointer;border-bottom:1px solid var(--line)}
+.thumb-stage iframe{position:absolute;top:0;left:0;width:1280px;height:880px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
+.thumb-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,12,18,0) 45%,rgba(9,12,18,.68) 100%);display:flex;align-items:flex-end;justify-content:center;padding:18px;opacity:.92;transition:background .2s ease}
+.opt-card:hover .thumb-veil{background:rgba(9,12,18,.35);align-items:center}
+.veil-btn{background:var(--blue);color:#fff;font-weight:700;font-size:.85rem;padding:10px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(43,92,255,.4);transition:transform .15s ease}
+.opt-card:hover .veil-btn{transform:scale(1.04)}
+
+.card-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.vibe{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-lt);font-weight:700;margin-bottom:6px}
+.card-body h2{font-size:1.35rem;letter-spacing:-.02em;margin-bottom:8px}
+.card-body p{color:var(--muted);font-size:.9rem;margin-bottom:20px;flex:1}
+.card-actions{display:flex;gap:10px}
+.btn-primary{flex:1;background:var(--blue);color:#fff;border:0;border-radius:10px;padding:11px 14px;font-weight:700;font-size:.88rem;cursor:pointer;font-family:inherit;transition:filter .15s ease}
+.btn-primary:hover{filter:brightness(1.12)}
+.btn-ghost{display:inline-flex;align-items:center;justify-content:center;background:var(--panel2);color:#e2e8f0;text-decoration:none;border:1px solid var(--line2);border-radius:10px;padding:11px 14px;font-weight:600;font-size:.85rem;white-space:nowrap}
+.btn-ghost:hover{border-color:var(--blue-lt);color:#fff}
+.btn-sms{display:inline-flex;align-items:center;justify-content:center;background:rgba(34,197,94,.14);color:#4ade80;text-decoration:none;border:1px solid rgba(34,197,94,.38);border-radius:10px;padding:11px 14px;font-weight:700;font-size:.84rem;white-space:nowrap}
+.btn-sms:hover{background:rgba(34,197,94,.22);color:#bbf7d0}
+.claim-sub{display:block;text-align:center;margin-top:11px;font-size:.78rem;color:var(--muted);text-decoration:none;font-weight:500}
+.claim-sub:hover{color:#fff;text-decoration:underline}
+
+.g-foot{border-top:1px solid var(--line);padding:24px 0 42px;text-align:center;color:var(--dim);font-size:.84rem}
+.g-foot a{color:var(--blue-lt);text-decoration:none}
+
+/* Full-Screen Interactive Viewer */
+#viewer{display:none;position:fixed;inset:0;z-index:100;background:#070a10;flex-direction:column}
+body.viewing #gallery{display:none}
+body.viewing #viewer{display:flex}
+
+.v-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#0d121c;border-bottom:1px solid var(--line2);flex-wrap:wrap}
+.v-left,.v-center,.v-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.v-back{background:var(--panel2);color:#e2e8f0;border:1px solid var(--line2);border-radius:8px;padding:8px 13px;font-weight:600;font-size:.83rem;cursor:pointer;font-family:inherit}
+.v-back:hover{border-color:var(--blue-lt);color:#fff}
+
+.seg{display:inline-flex;background:#070a10;border:1px solid var(--line2);border-radius:10px;padding:3px;gap:3px}
+.seg button{background:transparent;color:var(--muted);border:0;border-radius:7px;padding:7px 12px;font-size:.8rem;font-weight:600;cursor:pointer;font-family:inherit;transition:background .15s ease,color .15s ease;white-space:nowrap}
+.seg button:hover{color:#fff}
+.seg button.active{background:var(--blue);color:#fff}
+
+.v-open{color:var(--muted);text-decoration:none;font-size:.8rem;font-weight:600;padding:8px 11px;border-radius:8px;border:1px solid var(--line);white-space:nowrap}
+.v-open:hover{color:#fff;border-color:var(--line2)}
+.v-sms{background:rgba(34,197,94,.16);color:#4ade80;border:1px solid rgba(34,197,94,.4);text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 13px;border-radius:9px;white-space:nowrap}
+.v-sms:hover{background:rgba(34,197,94,.25);color:#bbf7d0}
+.v-claim{background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:.84rem;padding:9px 16px;border-radius:9px;white-space:nowrap;box-shadow:0 6px 18px rgba(43,92,255,.38)}
+.v-claim:hover{filter:brightness(1.1)}
+
+.v-stage{flex:1;overflow:auto;display:flex;justify-content:center;align-items:stretch;background:radial-gradient(800px 420px at 50% 0%,rgba(43,92,255,.12),transparent 70%),#070a10;padding:0;transition:padding .2s ease}
+.v-frame-shell{width:100%;height:100%;background:#fff;transition:width .25s ease,border-radius .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;overflow:hidden}
+.v-frame-shell iframe{width:100%;height:100%;border:0;background:#fff;flex:1}
+.phone-notch{display:none;height:28px;background:#0f172a;align-items:center;justify-content:center;flex:none}
+.phone-notch span{width:92px;height:14px;border-radius:999px;background:#020617;display:block}
+
+.v-stage.mobile{padding:22px 16px;align-items:flex-start}
+.v-stage.mobile .v-frame-shell{width:390px;max-width:100%;height:min(844px,calc(100vh - 104px));min-height:600px;border-radius:36px;border:10px solid #1e293b;box-shadow:0 30px 90px rgba(0,0,0,.65)}
+.v-stage.mobile .phone-notch{display:flex}
+
+@media(max-width:1040px){
+  .cards{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+}
+@media(max-width:720px){
+  .v-bar{padding:8px 10px;gap:8px}
+  .v-open,.vp-seg{display:none}
+  .seg button{padding:6px 8px;font-size:.73rem}
+  .v-sms,.v-claim{padding:7px 10px;font-size:.75rem}
+  .g-hero{padding:34px 0 24px}
+  .v-stage.mobile{padding:0;align-items:stretch}
+  .v-stage.mobile .v-frame-shell{width:100%;height:100%;min-height:0;border-radius:0;border:0;box-shadow:none}
+  .v-stage.mobile .phone-notch{display:none}
+}
+</style>
+</head>
+<body>
+
+<div id="gallery">
+  <header class="g-top"><div class="g-wrap g-top-in">
+    <div class="mic-brand"><span class="mic-dot"></span> Make It Count <span class="mic-sub">· Custom Preview Studio</span></div>
+    <div class="g-meta">
+      <span class="price-chip">Private Preview · Free to Explore</span>
+      <a class="call-sender" href="sms:+19494414671">Text Nathaniel: (949) 441-4671</a>
+    </div>
+  </div></header>
+
+  <main class="g-wrap">
+    <section class="g-hero">
+      <div class="biz-pill"><b>★ 5.0</b> · 24 Google Reviews · Tyler, Texas</div>
+      <h1>3 Custom Website Concepts for Ambriz Sanitation</h1>
+      <p>We built three completely different website directions from Ambriz Sanitation&#x27;s real Google reviews. Click any design below to explore the full site and switch between Desktop &amp; Mobile views.</p>
+    </section>
+
+    <section class="cards">
+      <article class="opt-card" data-open="1">
+        <div class="chrome">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <span class="url-bar">ambriz-sanitation-llc.com · Option 1</span>
+          <span class="opt-pill">Option 1</span>
+        </div>
+        <div class="thumb-stage" data-thumb="1" role="button" tabindex="0" aria-label="Open full preview of Classic Local Pro">
+          <iframe src="option-1.html" title="Classic Local Pro preview" loading="lazy" tabindex="-1" sandbox="allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <div class="thumb-veil">
+            <span class="veil-btn">Explore Full Site →</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="vibe">Clean · Direct · High-Conversion</div>
+          <h2>Classic Local Pro</h2>
+          <p>Focused, straight-to-the-point trade layout putting your rating, services, and click-to-call front and center.</p>
+          <div class="card-actions">
+            <button type="button" class="btn-primary" data-preview="1">View Full Demo</button>
+            <a class="btn-sms" data-ping-sms="1" href="sms:+19494414671?&amp;body=Hey%20Nathaniel%2C%20I%27m%20looking%20at%20Option%201%20for%20Ambriz%20Sanitation%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
+          </div>
+          <a class="claim-sub" data-ping-claim="1" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=ambriz-sanitation-llc_opt1" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 1 ($599) →</a>
+        </div>
+      </article>
+      <article class="opt-card" data-open="2">
+        <div class="chrome">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <span class="url-bar">ambriz-sanitation-llc.com · Option 2</span>
+          <span class="opt-pill">Option 2</span>
+        </div>
+        <div class="thumb-stage" data-thumb="2" role="button" tabindex="0" aria-label="Open full preview of Bold Industrial Dark">
+          <iframe src="option-2.html" title="Bold Industrial Dark preview" loading="lazy" tabindex="-1" sandbox="allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <div class="thumb-veil">
+            <span class="veil-btn">Explore Full Site →</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="vibe">Rugged · High-Contrast · Authority</div>
+          <h2>Bold Industrial Dark</h2>
+          <p>Dark architectural aesthetic with condensed headlines, live review telemetry card, service matrix, and dispatch hours.</p>
+          <div class="card-actions">
+            <button type="button" class="btn-primary" data-preview="2">View Full Demo</button>
+            <a class="btn-sms" data-ping-sms="2" href="sms:+19494414671?&amp;body=Hey%20Nathaniel%2C%20I%27m%20looking%20at%20Option%202%20for%20Ambriz%20Sanitation%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
+          </div>
+          <a class="claim-sub" data-ping-claim="2" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=ambriz-sanitation-llc_opt2" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 2 ($599) →</a>
+        </div>
+      </article>
+      <article class="opt-card" data-open="3">
+        <div class="chrome">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <span class="url-bar">ambriz-sanitation-llc.com · Option 3</span>
+          <span class="opt-pill">Option 3</span>
+        </div>
+        <div class="thumb-stage" data-thumb="3" role="button" tabindex="0" aria-label="Open full preview of Warm Neighborhood Editorial">
+          <iframe src="option-3.html" title="Warm Neighborhood Editorial preview" loading="lazy" tabindex="-1" sandbox="allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <div class="thumb-veil">
+            <span class="veil-btn">Explore Full Site →</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="vibe">Trust-First · Light · Approachable</div>
+          <h2>Warm Neighborhood Editorial</h2>
+          <p>Sunlit ivory palette with editorial serif typography, featured homeowner quote above the fold, and neighborly warmth.</p>
+          <div class="card-actions">
+            <button type="button" class="btn-primary" data-preview="3">View Full Demo</button>
+            <a class="btn-sms" data-ping-sms="3" href="sms:+19494414671?&amp;body=Hey%20Nathaniel%2C%20I%27m%20looking%20at%20Option%203%20for%20Ambriz%20Sanitation%20%E2%80%94%20let%27s%20talk.">I Like This →</a>
+          </div>
+          <a class="claim-sub" data-ping-claim="3" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=ambriz-sanitation-llc_opt3" target="_blank" rel="noopener noreferrer">Ready to launch? Claim Option 3 ($599) →</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="g-foot"><div class="g-wrap">
+    Private preview prepared for <strong>Ambriz Sanitation LLC</strong> by <a href="https://micountllc.com" target="_blank" rel="noopener noreferrer">Make It Count</a> · Live in 48 hours once you pick your favorite.
+  </div></footer>
+</div>
+
+<div id="viewer" aria-hidden="true">
+  <div class="v-bar">
+    <div class="v-left">
+      <button type="button" class="v-back" id="backBtn">← All 3 Options</button>
+    </div>
+    <div class="v-center">
+      <div class="seg" role="tablist" aria-label="Choose website design">
+        <button type="button" data-switch="1">1 · Classic Pro</button>
+        <button type="button" data-switch="2">2 · Dark Craft</button>
+        <button type="button" data-switch="3">3 · Warm Editorial</button>
+      </div>
+      <div class="seg vp-seg" role="group" aria-label="Viewport size">
+        <button type="button" data-vp="desktop" class="active">Desktop</button>
+        <button type="button" data-vp="mobile">Mobile</button>
+      </div>
+    </div>
+    <div class="v-right">
+      <a class="v-open" id="openTab" href="option-1.html" target="_blank" rel="noopener noreferrer">Full Tab ↗</a>
+      <a class="v-sms" id="smsBtn" href="sms:+19494414671?&amp;body=Hey%20Nathaniel%2C%20I%27m%20looking%20at%20Option%201%20for%20Ambriz%20Sanitation%20%E2%80%94%20let%27s%20talk.">Text Nathaniel About Opt 1</a>
+      <a class="v-claim" id="claimBtn" href="https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=ambriz-sanitation-llc_opt1" target="_blank" rel="noopener noreferrer">Claim Option 1 ($599) →</a>
+    </div>
+  </div>
+  <div class="v-stage" id="vStage">
+    <div class="v-frame-shell">
+      <div class="phone-notch"><span></span></div>
+      <iframe id="vFrame" title="Full site preview" sandbox="allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation"></iframe>
+    </div>
+  </div>
+</div>
+
+<script>
+const OPTIONS = [{"id": 1, "file": "option-1.html", "name": "Classic Local Pro", "badge": "Option 1", "vibe": "Clean · Direct · High-Conversion", "desc": "Focused, straight-to-the-point trade layout putting your rating, services, and click-to-call front and center.", "claim": "https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=ambriz-sanitation-llc_opt1", "sms": "sms:+19494414671?&body=Hey%20Nathaniel%2C%20I%27m%20looking%20at%20Option%201%20for%20Ambriz%20Sanitation%20%E2%80%94%20let%27s%20talk."}, {"id": 2, "file": "option-2.html", "name": "Bold Industrial Dark", "badge": "Option 2", "vibe": "Rugged · High-Contrast · Authority", "desc": "Dark architectural aesthetic with condensed headlines, live review telemetry card, service matrix, and dispatch hours.", "claim": "https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=ambriz-sanitation-llc_opt2", "sms": "sms:+19494414671?&body=Hey%20Nathaniel%2C%20I%27m%20looking%20at%20Option%202%20for%20Ambriz%20Sanitation%20%E2%80%94%20let%27s%20talk."}, {"id": 3, "file": "option-3.html", "name": "Warm Neighborhood Editorial", "badge": "Option 3", "vibe": "Trust-First · Light · Approachable", "desc": "Sunlit ivory palette with editorial serif typography, featured homeowner quote above the fold, and neighborly warmth.", "claim": "https://buy.stripe.com/dRm00i0Z3guT3JN1KKc3m00?client_reference_id=ambriz-sanitation-llc_opt3", "sms": "sms:+19494414671?&body=Hey%20Nathaniel%2C%20I%27m%20looking%20at%20Option%203%20for%20Ambriz%20Sanitation%20%E2%80%94%20let%27s%20talk."}];
+const PRICE = "$599";
+const SENDER = "Nathaniel";
+const SLUG = "ambriz-sanitation-llc";
+const BIZ_NAME = "Ambriz Sanitation";
+const PING_URL = "https://ping.micountllc.com/e";
+const MUTE_KEY = 'mic_mute';
+const OPEN_KEY = 'mic_open_' + SLUG;
+const OPEN_COOLDOWN_MS = 12 * 60 * 60 * 1000;
+let activeId = 1;
+let viewport = window.innerWidth < 760 ? 'mobile' : 'desktop';
+
+function showMuteNotice(msg) {
+  const el = document.createElement('div');
+  el.textContent = msg;
+  el.style.cssText = 'position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:999;background:#111622;color:#f8fafc;border:1px solid #2b5cff;padding:9px 16px;border-radius:999px;font-size:.8rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.45)';
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 4200);
+}
+
+(function handleMuteParam() {
+  try {
+    const qs = new URLSearchParams(window.location.search);
+    if (qs.get('mute') === '1') {
+      localStorage.setItem(MUTE_KEY, '1');
+      showMuteNotice('Alerts muted on this device (?mute=0 to re-enable)');
+    } else if (qs.get('mute') === '0') {
+      localStorage.removeItem(MUTE_KEY);
+      showMuteNotice('Alerts re-enabled on this device');
+    }
+  } catch (_) {}
+})();
+
+function isMuted() {
+  try { return localStorage.getItem(MUTE_KEY) === '1'; } catch (_) { return false; }
+}
+
+function sendPing(ev, opt) {
+  if (!PING_URL) return;
+  const host = window.location.hostname;
+  const forceTest = window.location.search.includes('testping=1');
+  if (!forceTest && (isMuted() || !host || host === '127.0.0.1' || host === 'localhost')) return;
+  const body = JSON.stringify({ slug: SLUG, biz: BIZ_NAME, ev, opt: opt ? String(opt) : '' });
+  try {
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(PING_URL, new Blob([body], { type: 'text/plain' }));
+    } else {
+      fetch(PING_URL, { method: 'POST', mode: 'cors', keepalive: true, body }).catch(() => {});
+    }
+  } catch (_) {}
+}
+
+let openSent = false;
+function fireOpenOnce() {
+  if (openSent) return;
+  try {
+    const last = Number(localStorage.getItem(OPEN_KEY) || '0');
+    if (last && (Date.now() - last) < OPEN_COOLDOWN_MS) {
+      openSent = true;
+      return;
+    }
+  } catch (_) {}
+  openSent = true;
+  try { localStorage.setItem(OPEN_KEY, String(Date.now())); } catch (_) {}
+  sendPing('open', '');
+}
+
+// Require real user interaction (touch/scroll/click/key) OR a genuine fresh navigate visit
+// (never fires on iOS Safari background/nearby-tab reloads or back_forward restores)
+(function armOpenPing() {
+  const navEntry = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || null;
+  const navType = navEntry ? navEntry.type : 'navigate';
+  const onInteract = () => fireOpenOnce();
+  ['pointerdown', 'touchstart', 'scroll', 'keydown'].forEach(evt => {
+    window.addEventListener(evt, onInteract, { once: true, passive: true });
+  });
+  if (navType === 'navigate') {
+    const checkFresh = () => {
+      if (openSent || document.visibilityState !== 'visible') return;
+      setTimeout(() => {
+        if (!openSent && document.visibilityState === 'visible' && document.hasFocus()) {
+          fireOpenOnce();
+        }
+      }, 1500);
+    };
+    if (document.visibilityState === 'visible') checkFresh();
+    else document.addEventListener('visibilitychange', checkFresh, { once: true });
+  }
+})();
+
+function scaleThumbs() {
+  document.querySelectorAll('.thumb-stage').forEach(stage => {
+    const ifr = stage.querySelector('iframe');
+    if (!ifr) return;
+    const scale = stage.clientWidth / 1280;
+    ifr.style.transform = 'scale(' + scale + ')';
+  });
+}
+window.addEventListener('resize', scaleThumbs);
+scaleThumbs();
+
+function setViewport(vp) {
+  viewport = vp === 'mobile' ? 'mobile' : 'desktop';
+  const stage = document.getElementById('vStage');
+  stage.classList.toggle('mobile', viewport === 'mobile');
+  document.querySelectorAll('[data-vp]').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.vp === viewport);
+  });
+}
+
+function openOption(id, pushHash) {
+  const opt = OPTIONS.find(o => o.id === Number(id)) || OPTIONS[0];
+  activeId = opt.id;
+  document.body.classList.add('viewing');
+  document.getElementById('viewer').setAttribute('aria-hidden', 'false');
+  const frame = document.getElementById('vFrame');
+  if (frame.getAttribute('src') !== opt.file) {
+    frame.setAttribute('src', opt.file);
+  }
+  document.getElementById('openTab').setAttribute('href', opt.file);
+  const smsEl = document.getElementById('smsBtn');
+  smsEl.setAttribute('href', opt.sms);
+  smsEl.textContent = 'Text ' + SENDER + ' About Opt ' + opt.id;
+  const claim = document.getElementById('claimBtn');
+  claim.setAttribute('href', opt.claim);
+  claim.textContent = 'Claim Option ' + opt.id + ' (' + PRICE + ') →';
+  document.querySelectorAll('[data-switch]').forEach(btn => {
+    btn.classList.toggle('active', Number(btn.dataset.switch) === opt.id);
+  });
+  setViewport(viewport);
+  if (pushHash !== false) {
+    sendPing('option', opt.id);
+    history.replaceState(null, '', '#option-' + opt.id);
+  }
+}
+
+function closeViewer() {
+  document.body.classList.remove('viewing');
+  document.getElementById('viewer').setAttribute('aria-hidden', 'true');
+  history.replaceState(null, '', window.location.pathname + window.location.search);
+  requestAnimationFrame(scaleThumbs);
+}
+
+document.querySelectorAll('[data-preview]').forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    openOption(btn.dataset.preview);
+  });
+});
+document.querySelectorAll('[data-thumb]').forEach(el => {
+  el.addEventListener('click', () => openOption(el.dataset.thumb));
+  el.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openOption(el.dataset.thumb); }
+  });
+});
+document.querySelectorAll('[data-switch]').forEach(btn => {
+  btn.addEventListener('click', () => openOption(btn.dataset.switch));
+});
+document.querySelectorAll('[data-vp]').forEach(btn => {
+  btn.addEventListener('click', () => setViewport(btn.dataset.vp));
+});
+document.querySelectorAll('[data-ping-sms]').forEach(el => {
+  el.addEventListener('click', () => sendPing('sms', el.dataset.pingSms));
+});
+document.querySelectorAll('[data-ping-claim]').forEach(el => {
+  el.addEventListener('click', () => sendPing('claim', el.dataset.pingClaim));
+});
+document.getElementById('smsBtn').addEventListener('click', () => sendPing('sms', activeId));
+document.getElementById('claimBtn').addEventListener('click', () => sendPing('claim', activeId));
+document.getElementById('backBtn').addEventListener('click', closeViewer);
+
+window.addEventListener('keydown', e => {
+  if (!document.body.classList.contains('viewing')) return;
+  if (e.key === 'Escape') closeViewer();
+  else if (e.key === '1' || e.key === '2' || e.key === '3') openOption(Number(e.key));
+  else if (e.key === 'm' || e.key === 'M') setViewport(viewport === 'mobile' ? 'desktop' : 'mobile');
+});
+
+const hashMatch = /^#option-([123])$/.exec(window.location.hash);
+if (hashMatch) {
+  openOption(Number(hashMatch[1]), false);
+}
+</script>
+</body>
+</html>
